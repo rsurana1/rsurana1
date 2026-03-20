@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 I'm currently working on building financial models and investor-facing research at Banyan Bridge, and developing the business plan & GTM strategy for an AI-powered clinical trial audit tool at Vital Clinical Solutions.<br> I'm looking to collaborate on Finance + AI/tech intersections — think fintech, healthtech, or tools that make financial analysis smarter and faster.<br>I'm looking for help with strengthening my Python and SQL skills for financial data analysis, and connecting with people building at the intersection of finance and emerging tech.<br>I'm currently learning advanced financial modeling (DCF, 3-statement), quantitative finance methods, and applied Python for FP&A workflows — as part of my MBA in Quantitative Finance at Babson.<br> Ask me about FP&A, PE deal sourcing, financial modeling, biotech startup finance, or navigating an MBA while working in finance roles simultaneously.<br> Fun fact I'm a finance person who genuinely gets excited about AI — and I'm on a mission to prove that spreadsheets and startups go better together than people think.
 
 
